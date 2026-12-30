@@ -284,6 +284,93 @@ export default function DesignPage() {
               </p>
             </div>
           </section>
+
+          <section className="mt-20" aria-labelledby="playbook-heading">
+            <SectionHead folio="06" title="Rebuild it in Canva — the human playbook" id="playbook-heading">
+              The posters above were art-directed with AI under a designer&apos;s brief. To
+              rebuild them from Canva&apos;s own templates and elements instead — the way a
+              graphic designer would — start in these two galleries and work in the
+              professional order: fonts first, then palette, then elements, then text.
+            </SectionHead>
+
+            <div className="prose max-w-[68ch]">
+              <ul>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/posters/templates/vintage/">
+                    Canva — vintage poster templates
+                  </a>{" "}
+                  (closest starting points: <em>Beige Vintage Ornamental Announcement Poster</em>,{" "}
+                  <em>Cream Vintage Page Border Poster</em>, <em>Gold and Brown Traditional Museum
+                  of History Poster</em>, <em>Beige Vintage Newspaper Poster</em>)
+                </li>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/certificates/templates/diploma/">
+                    Canva — diploma certificate templates
+                  </a>{" "}
+                  (closest starting points: <em>Beige and Brown Vintage Certificate of
+                  Appreciation</em>, <em>Beige and Brown Bordered Appreciation Certificate</em>,{" "}
+                  <em>Training Completion Certificate in Cream in Refined Traditional Style</em>)
+                </li>
+              </ul>
+              <p>
+                In the Elements panel, search: <em>engraved border frame</em>,{" "}
+                <em>certificate border ornament</em>, <em>wax seal stamp</em>,{" "}
+                <em>seal laurel wreath emblem</em>, <em>parchment paper texture</em>,{" "}
+                <em>engraved rose</em>, <em>capitol building vintage illustration</em>,{" "}
+                <em>open book engraving</em>, <em>quill inkpot vintage</em>,{" "}
+                <em>DNA helix line drawing</em>. Pull every illustration from one
+                artist/collection where you can — one visual hand is the difference between
+                &ldquo;designed&rdquo; and &ldquo;assembled&rdquo;. For type, search Canva Fonts
+                for <strong>Cinzel</strong> (the Roman-capital masthead),{" "}
+                <strong>Cormorant Garamond</strong> or <strong>EB Garamond</strong> (serif),
+                and <strong>Space Mono</strong> (the tracked-out subtitle).
+              </p>
+              <p>
+                The full research behind this page — composition and hierarchy, the guilloche
+                anatomy of currency engraving, the colour and type systems, an audit of the
+                v1 posters, and how to brief an AI generator like an art director so its
+                output obeys the same rules — is written up in the project&apos;s{" "}
+                <a
+                  className="link-underlined"
+                  href="https://github.com/Nikoxkx/Ap-Study-Hub/blob/arena/87ee17c9-ap-study-hub/docs/DESIGN-GUIDE.md"
+                >
+                  design guide
+                </a>
+                . The short version: one focal point, three hierarchy levels, one saturated
+                accent, generous empty parchment, and exact hex codes instead of eyeballed
+                colours.
+              </p>
+              <p>
+                The glyph set above is also exported as transparent 512px PNGs (ink version
+                linked below; replace <code>-ink</code> with <code>-white</code> in the URL
+                for the night set) — upload them in Canva&apos;s Uploads panel and they
+                behave like any other element:
+              </p>
+              <ul>
+                {(
+                  [
+                    ["Flag", "flag"],
+                    ["Open book", "book-open"],
+                    ["Rose", "rose"],
+                    ["Documents", "documents"],
+                    ["Capitol", "capitol"],
+                    ["Helix", "helix"],
+                    ["Triangle", "triangle"],
+                    ["Magnifier", "magnifier"],
+                    ["Rising graph", "graph"],
+                    ["Leaf", "leaf"],
+                    ["The seal", "seal"],
+                  ] as const
+                ).map(([label, file]) => (
+                  <li key={file}>
+                    <a className="link-underlined" href={`/design/glyphs/${file}-ink.png`} download>
+                      {label} — ink PNG
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
         </GlassCard>
       </div>
     </>
