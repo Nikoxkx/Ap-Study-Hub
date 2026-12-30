@@ -14,6 +14,7 @@ export function getNavigationCommands(): CommandItem[] {
     { id: "study-advanced", title: "Advanced Study Desk", context: "Goals, video watchlist, reports, roadmap, and optional sync", href: "/study?tab=advanced", kind: "Study" },
     { id: "videos", title: "Unit video library", context: "Curated videos for every unit of ten AP courses", href: "/videos", kind: "Video" },
     { id: "integrations", title: "Integrations & press kit", context: "Public registry, editorial brief, roadmap, and social card", href: "/integrations", kind: "Site" },
+    { id: "design-kit", title: "Wallpapers & design kit", context: "Founding-parchment wallpapers, glyphs, symbols, palette and live UI components", href: "/design", kind: "Site" },
     { id: "guides", title: "Study guides", context: "How to read, retrieve, write, and rehearse", href: "/guides", kind: "Study" },
     // Accounts are paused (`src/lib/accounts.ts`); with them off there is
     // nothing to search for, so neither entry exists.

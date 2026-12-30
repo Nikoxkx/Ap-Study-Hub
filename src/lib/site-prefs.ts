@@ -465,7 +465,9 @@ export function revivePrefs(value: unknown): SitePrefs {
     appearance: {
       wallpaper:
         typeof appearance.wallpaper === "string" &&
-        (appearance.wallpaper === "auto" || /^(custom:[a-z0-9-]{1,80}|\/[a-z0-9._-]+\.(jpe?g|png|webp))$/i.test(appearance.wallpaper))
+        !appearance.wallpaper.includes("..") &&
+        (appearance.wallpaper === "auto" ||
+          /^(custom:[a-z0-9-]{1,80}|\/(?:[a-z0-9._-]+\/)*[a-z0-9._-]+\.(jpe?g|png|webp))$/i.test(appearance.wallpaper))
           ? appearance.wallpaper
           : "auto",
       wallpaperBlur: clampNumber(appearance.wallpaperBlur, 0, 16, 0),

@@ -14,6 +14,7 @@ const columns = [
       { href: "/videos", label: "Watch by unit" },
       { href: "/guides", label: "Study smarter" },
       { href: "/integrations", label: "How it is built" },
+      { href: "/design", label: "Wallpapers & design kit" },
       { href: "/search", label: "Find anything" },
       { href: "/about", label: "Meet the student" },
     ],

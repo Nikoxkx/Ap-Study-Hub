@@ -40,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/accessibility"), lastModified: policy, changeFrequency: "yearly", priority: 0.3 },
     { url: absoluteUrl("/privacy"), lastModified: policy, changeFrequency: "yearly", priority: 0.3 },
     { url: absoluteUrl("/settings"), lastModified: isoDate(newestContent), changeFrequency: "monthly", priority: 0.5 },
+    { url: absoluteUrl("/design"), lastModified: isoDate(newestContent), changeFrequency: "monthly", priority: 0.4 },
     // Accounts are paused: both pages are noindex and neither is offered in the
     // navigation, so listing them here would only ask crawlers to read a notice.
     ...(ACCOUNTS_ENABLED

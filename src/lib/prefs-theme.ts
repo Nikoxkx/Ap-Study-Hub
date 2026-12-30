@@ -26,12 +26,16 @@ import {
   type SitePrefs,
 } from "./site-prefs";
 
-/** The four classroom paintings the site ships with. */
+/** The paintings the site ships with: four classroom photographs, plus the
+ *  letterpress-parchment set (see /design) in day, night and phone crops. */
 export const WALLPAPERS = [
   { path: "/bg-music-class.jpg", label: "Music room", note: "Warm, sunlit, the original" },
   { path: "/bg-class.jpg", label: "Classroom", note: "Wide desks and a green board" },
   { path: "/bg-class2.jpg", label: "Second classroom", note: "Cooler light, quieter" },
   { path: "/bg-corridor.jpg", label: "Corridor", note: "Long, empty, good for reading" },
+  { path: "/wallpapers/ap-study-hub-wallpaper-light.jpg", label: "Founding parchment — day", note: "Letterpress poster, 2560px" },
+  { path: "/wallpapers/ap-study-hub-wallpaper-dark.jpg", label: "Founding parchment — night", note: "The same poster after dark" },
+  { path: "/wallpapers/ap-study-hub-wallpaper-mobile.jpg", label: "Founding parchment — phone", note: "Portrait crop for lock screens" },
 ] as const;
 
 const FONT_STACKS = {
