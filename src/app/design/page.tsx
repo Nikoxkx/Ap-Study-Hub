@@ -249,6 +249,23 @@ export default function DesignPage() {
               poster, the night poster, and the phone crop.
             </SectionHead>
             <div className="prose max-w-[68ch]">
+              <ul>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/design/DAHfK8VcdX0/view">
+                    Founding Parchment — Day, in Canva
+                  </a>
+                </li>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/design/DAHfK4gRCmk/view">
+                    Founding Parchment — Night, in Canva
+                  </a>
+                </li>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/design/DAHfK9FqU1s/view">
+                    Founding Parchment — Phone, in Canva
+                  </a>
+                </li>
+              </ul>
               <p>
                 Canva&apos;s template gallery itself isn&apos;t reachable through its
                 connection here — the API can create canvases, import finished artwork,
