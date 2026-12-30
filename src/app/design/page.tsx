@@ -341,6 +341,28 @@ export default function DesignPage() {
                 colours.
               </p>
               <p>
+                Three template canvases at the exact wallpaper sizes — day and night at
+                1920×1080, phone at 1170×2532 — are waiting in the Canva folder, ready to
+                receive a gallery template&apos;s frame, your palette and the glyphs below:
+              </p>
+              <ul>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/design/DAHfK8e9yfE/view">
+                    Wallpaper template — Day (1920×1080)
+                  </a>
+                </li>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/design/DAHfK1K9yKo/view">
+                    Wallpaper template — Night (1920×1080)
+                  </a>
+                </li>
+                <li>
+                  <a className="link-underlined" href="https://www.canva.com/design/DAHfK_UvkOc/view">
+                    Wallpaper template — Phone (1170×2532)
+                  </a>
+                </li>
+              </ul>
+              <p>
                 The glyph set above is also exported as transparent 512px PNGs (ink version
                 linked below; replace <code>-ink</code> with <code>-white</code> in the URL
                 for the night set) — upload them in Canva&apos;s Uploads panel and they
